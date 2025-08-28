@@ -1,0 +1,533 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Give&Share - Donation Platform</title>
+  <style>
+    /* Reset */
+    * {margin: 0; padding: 0; box-sizing: border-box;}
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      line-height: 1.6;
+      background: #fdfdfd;
+      color: #333;
+    }
+
+    header {
+      background: url('https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?auto=format&fit=crop&w=1600&q=80') no-repeat center center/cover;
+      height: 90vh;
+      color: #fff;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      position: relative;
+    }
+
+    header::after {
+      content: "";
+      position: absolute;
+      top: 0; left: 0; right: 0; bottom: 0;
+      background: rgba(0,0,0,0.55);
+    }
+
+    header h1, header p, header a {
+      position: relative;
+      z-index: 1;
+    }
+
+    header h1 {
+      font-size: 3.5rem;
+      font-weight: 700;
+      background: linear-gradient(90deg, #ff6ec4, #7873f5);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    header p {
+      margin-top: 15px;
+      font-size: 1.2rem;
+    }
+
+    nav {
+      background: #111;
+      color: #fff;
+      padding: 15px;
+      text-align: center;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    nav a {
+      color: #fff;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: color 0.3s;
+    }
+
+    nav a:hover {
+      color: #ff6ec4;
+    }
+
+    section {
+      padding: 60px 20px;
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    section h2 {
+      text-align: center;
+      margin-bottom: 30px;
+      font-size: 2.2rem;
+      background: linear-gradient(90deg, #ff6ec4, #7873f5);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 25px;
+    }
+
+    .card {
+      background: #fff;
+      padding: 20px;
+      border-radius: 16px;
+      box-shadow: 0 8px 16px rgba(0,0,0,0.1);
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 12px 24px rgba(0,0,0,0.15);
+    }
+
+    .card img {
+      width: 100%;
+      border-radius: 12px;
+      margin-bottom: 15px;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 12px 25px;
+      background: linear-gradient(90deg, #ff6ec4, #7873f5);
+      color: #fff;
+      border-radius: 50px;
+      text-decoration: none;
+      margin-top: 10px;
+      font-weight: 500;
+      transition: opacity 0.3s;
+    }
+
+    .btn:hover {
+      opacity: 0.8;
+    }
+
+    .donation-form {
+      background: #fff;
+      padding: 30px;
+      border-radius: 16px;
+      box-shadow: 0 6px 14px rgba(0,0,0,0.1);
+      max-width: 600px;
+      margin: auto;
+    }
+
+    .donation-form input, .donation-form textarea, .donation-form select {
+      width: 100%;
+      padding: 12px;
+      margin: 10px 0;
+      border-radius: 8px;
+      border: 1px solid #ccc;
+    }
+
+    .donation-form button {
+      background: linear-gradient(90deg, #ff6ec4, #7873f5);
+      border: none;
+      padding: 12px 20px;
+      border-radius: 50px;
+      color: #fff;
+      font-weight: 600;
+      cursor: pointer;
+      transition: opacity 0.3s;
+    }
+
+    .donation-form button:hover {
+      opacity: 0.85;
+    }
+
+    footer {
+      background: #111;
+      color: #fff;
+      text-align: center;
+      padding: 25px;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#donate">Donate</a>
+    <a href="#ngo">NGOs</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <header id="home">
+    <h1>Give&Share</h1>
+    <p>Turn your unused clothes, books, and items into hope for someone in need</p>
+    <a href="#donate" class="btn">Start Donating</a>
+  </header>
+
+  <section id="donate">
+    <h2>Donate Items</h2>
+    <div class="cards">
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1512436991641-6745cdb1723f?auto=format&fit=crop&w=800&q=80" alt="Clothes">
+        <h3>Clothes</h3>
+        <p>Give away your old clothes to people who truly need them.</p>
+      </div>
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1521587760476-6c12a4b040da?auto=format&fit=crop&w=800&q=80" alt="Books">
+        <h3>Books</h3>
+        <p>Share knowledge and education by donating books.</p>
+      </div>
+      <div class="card">
+<img src="https://img.pikbest.com/origin/09/14/39/12xpIkbEsTvIA.png!bw700" alt="Toys">
+        <h3>Toys</h3>
+        <p>Bring joy to children with your unused toys.</p>
+      </div>
+    </div>
+
+    <div class="donation-form" style="margin-top:40px;">
+      <h3 style="text-align:center;">Quick Donation Form</h3>
+      <form>
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email" required>
+        <select required>
+          <option value="">Select Item Type</option>
+          <option>Clothes</option>
+          <option>Books</option>
+          <option>Toys</option>
+          <option>Others</option>
+        </select>
+        <textarea rows="4" placeholder="Donation Details"></textarea>
+        <input type="file">
+        <button type="submit">Submit Donation</button>
+      </form>
+    </div>
+  </section>
+
+  <section id="ngo">
+    <h2>Our Partner NGOs</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>Helping Hands</h3>
+        <p>Focused on supporting underprivileged children with books and clothes.</p>
+      </div>
+      <div class="card">
+        <h3>Care4All</h3>
+        <p>Providing food, shelter, and essentials to families in need.</p>
+      </div>
+      <div class="card">
+        <h3>GreenHope</h3>
+        <p>Spreading awareness and redistributing sustainable items.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <h2>About Us</h2>
+    <p style="text-align:center; max-width:800px; margin:auto;">
+      Give&Share is a platform dedicated to connecting donors with NGOs. Instead of letting clothes, books, and everyday items go unused, we help redirect them to people who can benefit. Together, we can reduce waste and spread kindness.
+    </p>
+  </section>
+
+  <section id="contact">
+    <h2>Contact Us</h2>
+    <p style="text-align:center;">Email: support@giveandshare.com | Phone: +1 234 567 890</p>
+  </section>
+
+  <footer>
+    <p>© 2025 Give&Share | Made with ❤️ for a better world</p>
+  </footer>
+
+</body>
+</html> -->
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Give&Share - Donation Platform</title>
+  <style>
+    /* Reset */
+    * {margin: 0; padding: 0; box-sizing: border-box;}
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      line-height: 1.6;
+      background: #fdfdfd;
+      color: #333;
+    }
+
+    header {
+      background: url('https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?auto=format&fit=crop&w=1600&q=80') no-repeat center center/cover;
+      height: 90vh;
+      color: #fff;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      position: relative;
+    }
+
+    header::after {
+      content: "";
+      position: absolute;
+      top: 0; left: 0; right: 0; bottom: 0;
+      background: rgba(0,0,0,0.55);
+    }
+
+    header h1, header p, header a {
+      position: relative;
+      z-index: 1;
+    }
+
+    header h1 {
+      font-size: 3.5rem;
+      font-weight: 700;
+      background: linear-gradient(90deg, #ff6ec4, #7873f5);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    header p {
+      margin-top: 15px;
+      font-size: 1.2rem;
+    }
+
+    nav {
+      background: #111;
+      color: #fff;
+      padding: 15px;
+      text-align: center;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    nav a {
+      color: #fff;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: color 0.3s;
+    }
+
+    nav a:hover {
+      color: #ff6ec4;
+    }
+
+    section {
+      padding: 60px 20px;
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    section h2 {
+      text-align: center;
+      margin-bottom: 30px;
+      font-size: 2.2rem;
+      background: linear-gradient(90deg, #ff6ec4, #7873f5);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 25px;
+    }
+
+    .card {
+      background: #fff;
+      padding: 20px;
+      border-radius: 16px;
+      box-shadow: 0 8px 16px rgba(0,0,0,0.1);
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 12px 24px rgba(0,0,0,0.15);
+    }
+
+    .card img {
+      width: 100%;
+      border-radius: 12px;
+      margin-bottom: 15px;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 12px 25px;
+      background: linear-gradient(90deg, #ff6ec4, #7873f5);
+      color: #fff;
+      border-radius: 50px;
+      text-decoration: none;
+      margin-top: 10px;
+      font-weight: 500;
+      transition: opacity 0.3s;
+    }
+
+    .btn:hover {
+      opacity: 0.8;
+    }
+
+    .donation-form {
+      background: #fff;
+      padding: 30px;
+      border-radius: 16px;
+      box-shadow: 0 6px 14px rgba(0,0,0,0.1);
+      max-width: 600px;
+      margin: auto;
+    }
+
+    .donation-form input, .donation-form textarea, .donation-form select {
+      width: 100%;
+      padding: 12px;
+      margin: 10px 0;
+      border-radius: 8px;
+      border: 1px solid #ccc;
+    }
+
+    .donation-form button {
+      background: linear-gradient(90deg, #ff6ec4, #7873f5);
+      border: none;
+      padding: 12px 20px;
+      border-radius: 50px;
+      color: #fff;
+      font-weight: 600;
+      cursor: pointer;
+      transition: opacity 0.3s;
+    }
+
+    .donation-form button:hover {
+      opacity: 0.85;
+    }
+
+    footer {
+      background: #111;
+      color: #fff;
+      text-align: center;
+      padding: 25px;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#donate">Donate</a>
+    <a href="#ngo">NGOs</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <header id="home">
+    <h1>Give&Share</h1>
+    <p>Turn your unused clothes, books, and items into hope for someone in need</p>
+    <a href="#donate" class="btn">Start Donating</a>
+  </header>
+
+  <section id="donate">
+    <h2>Donate Items</h2>
+    <div class="cards">
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1512436991641-6745cdb1723f?auto=format&fit=crop&w=800&q=80" alt="Clothes">
+        <h3>Clothes</h3>
+        <p>Give away your old clothes to people who truly need them.</p>
+      </div>
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1521587760476-6c12a4b040da?auto=format&fit=crop&w=800&q=80" alt="Books">
+        <h3>Books</h3>
+        <p>Share knowledge and education by donating books.</p>
+      </div>
+      <div class="card">
+<img src="https://img.pikbest.com/origin/09/14/39/12xpIkbEsTvIA.png!bw700" alt="Toys">
+        <h3>Toys</h3>
+        <p>Bring joy to children with your unused toys.</p>
+      </div>
+    </div>
+
+    <div class="donation-form" style="margin-top:40px;">
+      <h3 style="text-align:center;">Quick Donation Form</h3>
+      <!-- Formspree form -->
+      <form action="https://formspree.io/f/xqadawwa" method="POST">
+        <input type="text" name="name" placeholder="Your Name" required>
+        <input type="email" name="email" placeholder="Your Email" required>
+        <input type="text" name="address" placeholder="Pickup Address" required>
+        <input type="tel" name="phone" placeholder="Contact Number" required>
+        <select name="item" required>
+          <option value="">Select Item Type</option>
+          <option>Clothes</option>
+          <option>Books</option>
+          <option>Toys</option>
+          <option>Others</option>
+        </select>
+        <textarea name="details" rows="4" placeholder="Donation Details"></textarea>
+        <input type="file" name="file">
+        <button type="submit">Submit Donation</button>
+      </form>
+    </div>
+  </section>
+
+  <section id="ngo">
+    <h2>Our Partner NGOs</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>Helping Hands</h3>
+        <p>Focused on supporting underprivileged children with books and clothes.</p>
+      </div>
+      <div class="card">
+        <h3>Care4All</h3>
+        <p>Providing food, shelter, and essentials to families in need.</p>
+      </div>
+      <div class="card">
+        <h3>GreenHope</h3>
+        <p>Spreading awareness and redistributing sustainable items.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <h2>About Us</h2>
+    <p style="text-align:center; max-width:800px; margin:auto;">
+      Give&Share is a platform dedicated to connecting donors with NGOs. Instead of letting clothes, books, and everyday items go unused, we help redirect them to people who can benefit. Together, we can reduce waste and spread kindness.
+    </p>
+  </section>
+
+  <section id="contact">
+    <h2>Contact Us</h2>
+    <p style="text-align:center;">Email: anshumanpmintern@gmail.com| Phone: +918287679459</p>
+  </section>
+
+  <footer>
+    <p>© 2025 Give&Share | Made with ❤️ for a better world</p>
+  </footer>
+
+</body>
+</html>
